@@ -39,6 +39,7 @@ const navSections: NavSection[] = [
   {
     label: '',
     items: [
+      /* Hidden from sidebar:
       { icon: LayoutDashboard, label: 'Dashboard', path: '/dashboard' },
       { icon: Package, label: 'Artifacts', path: '/artifacts' },
       { icon: Network, label: 'Cluster', path: '/clusters' },
@@ -49,6 +50,7 @@ const navSections: NavSection[] = [
       { icon: ShieldAlert, label: 'Audits', path: '/audit' },
       { icon: PlayCircle, label: 'Jobs', path: '/jobs' },
       { icon: Settings, label: 'LDAP', path: '/ldap-settings' },
+      */
       { 
         icon: Bot, 
         label: 'AI OPS', 
@@ -57,7 +59,9 @@ const navSections: NavSection[] = [
           { icon: Zap, label: 'Automation', path: '/ai-ops/automation' }
         ]
       },
+      /*
       { icon: Users, label: 'User Management', path: '/user-management' },
+      */
     ],
   },
 ];
@@ -66,7 +70,7 @@ export function Sidebar() {
   const { decodedToken, logout } = useAuth();
   const { isAdmin } = usePermissions();
   const [expandedItems, setExpandedItems] = useState<Record<string, boolean>>({
-    Clusters: true,
+    'AI OPS': true,
   });
   const location = useLocation();
   const displayName = decodedToken?.preferred_username || decodedToken?.name || 'Authenticated';
