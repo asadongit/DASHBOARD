@@ -1,21 +1,10 @@
 import { useState } from 'react';
 import { NavLink, useLocation } from 'react-router-dom';
 import {
-  Activity,
-  Bell,
   Bot,
   ChevronDown,
   ChevronRight,
-  LayoutDashboard,
-  LineChart,
   LogOut,
-  Network,
-  Package,
-  PlayCircle,
-  Server,
-  Settings,
-  ShieldAlert,
-  Users,
   Shield,
   Zap,
 } from 'lucide-react';
